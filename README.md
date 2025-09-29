@@ -2,7 +2,7 @@
 
 This project implements a neural network solution for translating mathematical expressions from infix notation (e.g., `(a + b) * c`) to postfix notation (e.g., `ab+c*`) using deep learning techniques.
 
-The work was developed as part of a Deep Learning course assignment for graduate studies in Computer Science.
+The work was developed as part of a graduate-level Artificial Intelligence course assignment.
 
 ## Objective
 
